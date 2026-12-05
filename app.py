@@ -7,6 +7,9 @@ def placeholder_reply(message: str) -> str:
     """TEMPORARY: to replace with the agent (pathmaker/agent.py) when it exists."""
     return "The assistant is not connected yet. You wrote: " + message
 
+DISCLOSURE = ("You are chatting with an AI assistant, not a person. "
+              "Its answers can be wrong, so check important details with the companies.")
+
 st.set_page_config(page_title="PathMaker", page_icon="🧭", layout="centered")
 st.title("PathMaker")
 st.info(DISCLOSURE)
