@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 
 # Explicit path: without it, load_dotenv also searches parent folders and may
 # pick up a .env that is not yours, hiding the error.
-load_dotenv(Path(__file__).parent / ".env")
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 # Model responses can contain any character. Without this, an emoji in a
 # reply crashes the script on a Windows console.
@@ -30,6 +30,6 @@ API_KEY = os.getenv("GOOGLE_API_KEY")
 
 # The "-latest" aliases always point at the newest stable release, so the code
 # is not pinned to a model that gets retired.
-MODEL = "gemini-flash-lite-latest"
+MODEL = "gemini-3.5-flash-lite"
 
 TEMPERATURE = 0.7
