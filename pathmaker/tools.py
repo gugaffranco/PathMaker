@@ -41,8 +41,6 @@ def get_company_info(name: str) -> dict:
             return c
     return {"error": f"Company '{name}' not found. Use match_companies to see valid names."}
 
-
-
 # ----------------------------------------- Tools --------------------------------------------
 
 # TOOLS TO BUILD (priority order)
