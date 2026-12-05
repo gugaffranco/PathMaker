@@ -1,7 +1,6 @@
 import streamlit as st
 
-DISCLOSURE = ("You are chatting with an AI assistant, not a person. "
-              "Its answers can be wrong, so check important details with the companies.")
+import pathmaker.config as config
 
 
 def placeholder_reply(message: str) -> str:

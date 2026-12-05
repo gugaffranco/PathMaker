@@ -1,0 +1,7 @@
+[
+  {"name": "DataCorp", "field": "Data Science", "roles": ["Data Science internship", "Data Analyst"], "keywords": ["machine learning", "python", "statistics"], "description": "Builds forecasting tools for retail companies.", "linkedin": "https://www.linkedin.com/company/datacorp-fake", "open_day": "2027-01-20"},
+  {"name": "FinBank", "field": "Finance", "roles": ["Risk Analyst internship"], "keywords": ["risk", "excel", "statistics"], "description": "A retail bank with a risk analytics team.", "linkedin": "https://www.linkedin.com/company/finbank-fake", "open_day": "2027-02-03"},
+  {"name": "ShopNow", "field": "Marketing", "roles": ["Marketing Analytics internship"], "keywords": ["customers", "sql", "dashboards"], "description": "An online store that analyses customer behaviour.", "linkedin": "https://www.linkedin.com/company/shopnow-fake", "open_day": "2027-01-27"},
+  {"name": "CloudWorks", "field": "Software", "roles": ["Backend internship", "Data Engineer"], "keywords": ["python", "cloud", "databases"], "description": "Cloud infrastructure for small businesses.", "linkedin": "https://www.linkedin.com/company/cloudworks-fake", "open_day": "2027-02-10"},
+  {"name": "HealthAI", "field": "Data Science", "roles": ["Machine Learning internship"], "keywords": ["machine learning", "health", "deep learning"], "description": "Uses deep learning to read medical images.", "linkedin": "https://www.linkedin.com/company/healthai-fake", "open_day": "2027-01-15"}
+]

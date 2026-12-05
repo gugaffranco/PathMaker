@@ -40,7 +40,7 @@ env = pathlib.Path(__file__).parent / ".env"
 check(".env file exists", env.exists(), "copy it from .env.example" if not env.exists() else "")
 
 try:
-    import config
+    import pathmaker.config as config
 except Exception as e:
     check("config.py loads", False, str(e))
     sys.exit(1)
