@@ -1,7 +1,7 @@
 [project]
 name = "pathmaker"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI assistant for the NOVA IMS career fair"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -17,3 +17,11 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14"]
+build-backend = "uv_build"
+
+# The package folder sits at the project root (flat layout), not under src/.
+[tool.uv.build-backend]
+module-root = ""
