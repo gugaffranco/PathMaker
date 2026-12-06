@@ -1,7 +1,8 @@
 import json
-from pathlib import Path
 
-CONVERSATIONS_FOLDER = Path(__file__).parent.parent / "data" / "conversations"
+from pathmaker import config
+
+CONVERSATIONS_FOLDER = config.DATA_FOLDER / "conversations"
 
 
 def save_conversation(conversation_id, messages):

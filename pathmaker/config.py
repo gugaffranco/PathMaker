@@ -26,10 +26,22 @@ for _stream in (sys.stdout, sys.stderr):
 # no tools are involved. That is noise, so silence this logger only.
 logging.getLogger("google_genai.models").setLevel(logging.ERROR)
 
+ROOT = Path(__file__).resolve().parent.parent  # the project folder
+DATA_FOLDER = ROOT / "data"  # where the app keeps its files (git ignores it)
+
 API_KEY = os.getenv("GOOGLE_API_KEY")
 
-# The "-latest" aliases always point at the newest stable release, so the code
-# is not pinned to a model that gets retired.
+# Fixed model id: Google retires models on its own schedule, and then we change it here.
+# Stronger option: gemini-3.8-flash.
 MODEL = "gemini-3.5-flash-lite"
-
 TEMPERATURE = 0.7
+
+# Tracing (Langfuse). Without both keys, tracing stays off and the app still works.
+LANGFUSE_PUBLIC_KEY = os.getenv("LANGFUSE_PUBLIC_KEY", "")
+LANGFUSE_SECRET_KEY = os.getenv("LANGFUSE_SECRET_KEY", "")
+LANGFUSE_BASE_URL = os.getenv("LANGFUSE_BASE_URL", "https://cloud.langfuse.com")  # EU region
+TRACING = bool(LANGFUSE_PUBLIC_KEY and LANGFUSE_SECRET_KEY) and (
+    os.getenv("LANGFUSE_TRACING_ENABLED", "true").lower() != "false"
+)
+# false (default): traces keep timings, tokens and errors, never what the student wrote.
+TRACE_CONTENT = os.getenv("TRACE_CONTENT", "false").lower() == "true"
